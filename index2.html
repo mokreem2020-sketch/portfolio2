@@ -1,0 +1,159 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Mohammed Abdelkareem Osman Tahir - Portfolio</title>
+
+    
+    <link rel="stylesheet" href="styles.css">
+    
+</head>
+
+<body>
+
+    <!-- Header -->
+    <header>
+        <nav>
+            <h2 class="logo">Mohammed A.O.T</h2>
+            <ul class="nav-links">
+                <li><a href="#hero">Home</a></li>
+                <li><a href="#about">About</a></li>
+                <li><a href="#skills">Skills</a></li>
+                <li><a href="#projects">Projects</a></li>
+                <li><a href="#calculator">GPA Calculator</a></li>
+                <li><a href="#contact">Contact</a></li>
+            </ul>
+        </nav>
+    </header>
+
+    <main>
+
+        <!-- Hero Section -->
+        <section id="hero">
+            <div class="hero-content">
+                <img src="pic1.png" alt="Profile Picture">
+                <h1>Mohammed Abdelkareem Osman Tahir</h1>
+                <h3>Frontend Developer</h3>
+                <p>Computer Science Student passionate about building real digital solutions.</p>
+                <a href="#projects" class="btn">View My Work</a>
+            </div>
+        </section>
+
+        <!-- About Section -->
+        <section id="about">
+            <h2>About Me</h2>
+            <p>
+                I am a Year 2 Computer Science student with a strong interest in frontend development.
+                My long-term goal is to become the owner of a successful software company
+                that builds impactful digital solutions.
+            </p>
+        </section>
+
+        <section id="skills">
+    <h2>Technical Skills</h2>
+
+    <div class="skill">
+        <p>HTML</p>
+        <div class="progress"><div class="progress-bar" style="width:90%"></div></div>
+    </div>
+
+    <div class="skill">
+        <p>CSS</p>
+        <div class="progress"><div class="progress-bar" style="width:85%"></div></div>
+    </div>
+
+    <div class="skill">
+        <p>JavaScript</p>
+        <div class="progress"><div class="progress-bar" style="width:75%"></div></div>
+    </div>
+
+    <div class="skill">
+        <p>GitHub</p>
+        <div class="progress"><div class="progress-bar" style="width:70%"></div></div>
+    </div>
+
+</section>
+
+        <!-- Projects Section -->
+        <section id="projects">
+            <h2>Projects</h2>
+
+            <div class="project-card">
+                <img src="pic3.jpeg" alt="images">
+                <h3>Secondary School Website</h3>
+                <p>Designed and developed a website for my former secondary school to improve online presence.</p>
+                <p><strong>Technologies:</strong> HTML, CSS</p>
+            </div>
+
+            <div class="project-card">
+                <img src="pic4.jpeg" alt="images">
+                <h3>Sudan International Airport Website</h3>
+                <p>Created a responsive airport website prototype to provide flight information and services.</p>
+                <p><strong>Technologies:</strong> HTML, CSS, JavaScript</p>
+            </div>
+
+            <div class="project-card">
+                <img src="pic2.jpeg" alt="images">
+                <h3>Software Company Website</h3>
+                <p>Built a business-style website prototype for my future software company.</p>
+                <p><strong>Technologies:</strong> HTML, CSS</p>
+            </div>
+        </section>
+
+        <!-- GPA Calculator Section -->
+        <section id="calculator">
+            <h2>Student GPA Calculator</h2>
+            <p>Enter your course marks to calculate your GPA.</p>
+
+            <input type="number" id="mark1" placeholder="Course 1 Mark">
+            <input type="number" id="mark2" placeholder="Course 2 Mark">
+            <input type="number" id="mark3" placeholder="Course 3 Mark">
+
+            <button onclick="calculateGPA()">Calculate GPA</button>
+
+            <p id="result"></p>
+        </section>
+
+         <section id="cv">
+    <h2>My CV</h2>
+
+    <p><strong>Name:</strong> Mohammed Abdelkareem Osman Tahir</p>
+    <p><strong>Program:</strong> Computer Science – Year 2</p>
+    <p><strong>Career Goal:</strong> To become the owner of a software company.</p>
+
+    <h3>Skills</h3>
+    <ul>
+        <li>HTML & CSS</li>
+        <li>JavaScript</li>
+        <li>Git & GitHub</li>
+        <li>Responsive Design</li>
+    </ul>
+
+    <a href="Mohammed-cv.pdf.docx" download class="btn">Download CV</a>
+</section>
+
+        <!-- Contact Section -->
+        <section id="contact">
+            <h2>Contact Me</h2>
+
+            <form id="contactForm">
+                <input type="text" id="name" placeholder="Your Name">
+                <input type="email" id="email" placeholder="Your Email">
+                <textarea id="message" placeholder="Your Message"></textarea>
+                <button type="submit">Send Message</button>
+            </form>
+
+        </section>
+
+    </main>
+
+    <footer>
+        <p>© <span id="year"></span>  Mohammed Abdelkareem Osman Tahir</p>
+    </footer>
+
+    <!-- Link JS -->
+    <script src="main.js"></script>
+
+</body>
+</html>
